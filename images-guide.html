@@ -1,0 +1,91 @@
+<!-- Placeholder Images Guide -->
+<!-- 
+Since image generation is currently unavailable, here's how to add images:
+
+METHOD 1: Use Free Stock Photos
+================================
+Visit these websites and download relevant images:
+
+1. For classroom photos:
+   - Unsplash.com: Search "indian classroom" or "students studying"
+   - Pexels.com: Search "classroom india" or "coaching center"
+
+2. For teacher photos:
+   - Use professional headshots of your actual teachers
+   - Or use stock photos from Unsplash: "indian teacher" "professor"
+
+3. For gallery:
+   - Take actual photos of your academy
+   - Or use stock: "students group study" "science lab" "awards ceremony"
+
+METHOD 2: Generate Gradient Placeholders (Current Setup)
+=========================================================
+The CSS already includes fallbacks for missing images with gradient backgrounds.
+
+METHOD 3: Use placeholder services (Temporary)
+===============================================
+Replace image src with:
+- https://via.placeholder.com/500x500/0066ff/ffffff?text=Classroom
+- https://via.placeholder.com/300x300/0066ff/ffffff?text=Faculty
+
+REQUIRED IMAGES LIST:
+=====================
+1. classroom-1.jpg (500x500px) - Main about section image
+2. faculty-1.jpg (300x300px) - Abhishek Jaiswal (Physics/Chemistry)
+3. faculty-2.jpg (300x300px) - Abhishek Dubey (Maths)  
+4. faculty-3.jpg (300x300px) - Dr. Priya Singh (Biology)
+5. faculty-4.jpg (300x300px) - Rajesh Verma (Commerce)
+6. gallery-1.jpg (300x300px) - Interactive Classroom
+7. gallery-2.jpg (300x300px) - Student Activities
+8. gallery-3.jpg (300x300px) - Awards & Achievements
+9. gallery-4.jpg (300x300px) - Science Laboratory
+10. gallery-5.jpg (300x300px) - Library & Study Room
+11. gallery-6.jpg (300x300px) - Top Performers
+
+HOW TO ADD YOUR IMAGES:
+=======================
+1. Collect/download images
+2. Rename them to match the names above
+3. Place them in the UddhavAcademy folder (same location as index.html)
+4. Refresh the website - images will automatically appear!
+
+TIPS:
+=====
+- Use JPG format for photos
+- Optimize images (compress to reduce file size)
+- Maintain aspect ratios mentioned
+- Use bright, clear, professional photos
+- Real academy photos build more trust than stock photos
+-->
+
+<!-- External Placeholder Service Integration -->
+<!-- Uncomment this script if you want to use online placeholders temporarily -->
+<!--
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Replace all images with placeholder service if they fail to load
+    const images = [
+        { selector: 'img[src="classroom-1.jpg"]', text: 'Udbhav Academy Classroom', size: '500x500' },
+        { selector: 'img[src="faculty-1.jpg"]', text: 'Abhishek Jaiswal Sir', size: '300x300' },
+        { selector: 'img[src="faculty-2.jpg"]', text: 'Abhishek Dubey Sir', size: '300x300' },
+        { selector: 'img[src="faculty-3.jpg"]', text: 'Dr. Priya Singh', size: '300x300' },
+        { selector: 'img[src="faculty-4.jpg"]', text: 'Rajesh Verma Sir', size: '300x300' },
+        { selector: 'img[src="gallery-1.jpg"]', text: 'Interactive Classroom', size: '300x300' },
+        { selector: 'img[src="gallery-2.jpg"]', text: 'Student Activities', size: '300x300' },
+        { selector: 'img[src="gallery-3.jpg"]', text: 'Awards & Achievements', size: '300x300' },
+        { selector: 'img[src="gallery-4.jpg"]', text: 'Science Laboratory', size: '300x300' },
+        { selector: 'img[src="gallery-5.jpg"]', text: 'Library & Study Room', size: '300x300' },
+        { selector: 'img[src="gallery-6.jpg"]', text: 'Top Performers', size: '300x300' }
+    ];
+
+    images.forEach(img => {
+        const element = document.querySelector(img.selector);
+        if (element) {
+            element.onerror = function() {
+                this.src = `https://via.placeholder.com/${img.size}/0066ff/ffffff?text=${encodeURIComponent(img.text)}`;
+            };
+        }
+    });
+});
+</script>
+-->
